@@ -62,8 +62,7 @@ describe('selectModel', () => {
   it('routes among the generated Kimi frontier models', () => {
     const exec = selectModel(agents.executor.capabilities, 'provider:kimi');
     expect(exec.provider).toBe('kimi');
-    expect(['kimi-k3', 'kimi-k27-code', 'kimi-k26']).toContain(exec.id);
-    expect(modelById('kimi-k27-code-highspeed')?.autoRoute).toBe(false);
+    expect(['kimi-k31-pro', 'kimi-k3']).toContain(exec.id);
   });
 
   it('a provider pin ignores the candidate list and availability', () => {
@@ -220,7 +219,7 @@ describe('custom models (user-registered)', () => {
       { ...newOpus, id: 'anthropic-opus', model: 'hijacked' },
     ]);
     // The built-in keeps its model name; the colliding custom entry is dropped.
-    expect(modelById('anthropic-opus')?.model).toBe('claude-opus-5');
+    expect(modelById('anthropic-opus')?.model).toBe('claude-opus-5-5');
   });
 
   it('drops an invalid entry but keeps the valid ones', () => {
@@ -453,7 +452,7 @@ describe('resolveModel', () => {
 
   it('wires the pinned model when one is given', () => {
     expect(resolveModel(agents.triage.capabilities, 'anthropic-opus').modelId).toBe(
-      'claude-opus-5'
+      'claude-opus-5-5'
     );
   });
 

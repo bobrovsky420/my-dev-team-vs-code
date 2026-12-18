@@ -15,11 +15,11 @@ describe('steeringFor', () => {
   it('returns no steering for a frontier model that clears every threshold', () => {
     expect(steeringFor(model('anthropic-opus'))).toBe('');
     expect(steeringFor(model('anthropic-sonnet'))).toBe('');
-    expect(steeringFor(model('openai-gpt56-sol'))).toBe('');
+    expect(steeringFor(model('openai-gpt62-sol'))).toBe('');
   });
 
   it('steers only output format for DeepSeek (strong reasoning/coding, weaker format)', () => {
-    const steering = steeringFor(model('deepseek-v4-flash'));
+    const steering = steeringFor(model('deepseek-flash'));
     expect(steering).toContain('Model-specific guidance');
     expect(steering).toContain('specific format');
     // It reasons and codes at frontier level, so those rules must not fire.

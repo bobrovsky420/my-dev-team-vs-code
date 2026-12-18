@@ -5,7 +5,7 @@ label: Kimi K3 (Moonshot AI)
 provider: kimi
 model: kimi-k3
 contextWindow: 1_048_576
-tier: complex
+tier: moderate
 capabilities:
   reasoning: 0.99
   code-generation: 0.98
@@ -17,8 +17,8 @@ capabilities:
   long-context: 1.0
 ---
 
-Moonshot AI's most capable flagship for long-horizon coding, knowledge work,
-deep reasoning, and visual understanding, with a 1M-token context window.
-Thinking is always enabled. The integration uses the OpenAI-compatible Chat
+Moonshot AI's previous K3 flagship for coding, knowledge work, reasoning and
+visual understanding, with a 1M-token context window. Routed to moderate work
+now that K3.1 Pro covers the hardest tasks. Thinking is always enabled. The integration uses the OpenAI-compatible Chat
 Completions API and requires a MOONSHOT_API_KEY. Capability scores are
 provisional registry estimates; pricing is unseeded.

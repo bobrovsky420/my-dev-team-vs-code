@@ -20,5 +20,5 @@ capabilities:
 DeepSeek's highest-performance model (DeepSeek-V4-Pro): deeper reasoning and
 stronger code for hard multi-step problems, with a 1M-token context window.
 Supports both non-thinking and thinking (default) modes. Costs more and runs
-slower than V4 Flash, so reserve it for work that benefits. Requires a DeepSeek
-API key.
+slower than DeepSeek Flash, so reserve it for work that benefits. The registry
+price is the peak rate; off-peak hours bill half. Requires a DeepSeek API key.
